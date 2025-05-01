@@ -1,0 +1,10 @@
+<h1><%= title %></h1>
+<a href="/new">Post a new message</a>
+<ul>
+  <% messages.forEach(message => { %>
+    <li>
+      <strong><%= message.user %></strong>: <%= message.text %> <em>(<%= message.added.toLocaleString() %>)</em>
+    </li>
+  <% }) %>
+</ul>
+
